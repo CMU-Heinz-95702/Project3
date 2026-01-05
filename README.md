@@ -383,6 +383,23 @@ You need not employ a system clock. You should be able to make clear statements 
      Submit just Block.java and BlockChain.java to Gradescope. For this task, you are only submitting these two source files.
 -----
 
+## Autograder concerns
+
+We’ve noticed a few recurring issues causing autograder failures in Task 0.
+Please check the following before resubmitting:
+
+Multiple Scanners:
+Use only one Scanner object for all input. Creating more than one (e.g., one in menu() and one in main()) causes the grader’s input to get out of sync and leads to timeouts or missing output.
+
+JSON Output:
+Make sure your toString() includes both "ds_chain" and "chainHash" in the JSON output (with quotes and underscores). The autograder looks specifically for those keys.
+
+Startup Delays:
+If you have any heavy computation (like computeHashesPerSecond()), either move it inside an option (e.g., option 0) or shorten it. Long startup delays can cause the grader to time out before reading your menu or output.
+
+Fixing these issues should resolve most test case failures (timeouts, missing "ds_chain", and “should detect corruption” errors).
+
+
 ## Task 1 A Client Server Blockchain Simulator
 
 The client side execution of Task 1 will appear exactly the same as in Task 0. The primary difference will be that, behind the scenes, there will be a client server interaction using JSON over TCP sockets. The blockchain will exist on the server. It will be constructed there and the client will make requests for operations over a TCP socket. The client will be focused on driving the menu driven interaction and communicating with the server on the backend. If the client exits, the server will still handle new requests with the existing blockchain intact. This task requires you to build a client-server blockchain application using TCP sockets and JSON for communication. The blockchain will reside on the server, and the client will interact with it through JSON-formatted requests and responses.
@@ -1419,5 +1436,3 @@ The autograder will:
 - [ ] All requests are properly signed
 
 Good luck!
-
-
