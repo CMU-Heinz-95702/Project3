@@ -363,13 +363,16 @@ data and analysis. That commentary will be present in the comments of your main 
 
 
 
-- When the user chooses option 1 to add a transaction, their program must (1) ask for the difficulty, (2) ask for the transaction string, (3) actually mine a block (perform proof-of-work) with that difficulty, and then print the exact phrase Total execution time to mine this block was X milliseconds. Next, when the user chooses option 2 to verify, their code must check the whole chain and then print Chain verification: TRUE if everything is valid.
-Menu printing: Every time the program loops, it must display the menu exactly as written, including punctuation and wording.
-If the spacing, periods, or capitalization differ, the Gradescope unit tests will fail. When the user selects 3 to “View the blockchain”, the program must print a JSON object that includes:
-A top-level JSON array named "ds_chain" containing all the blocks.
-A top-level string field named "chainHash" with the most recent block’s hash.
-The exact order of fields inside the JSON is not important, but the key names must appear in the output.
-When a user adds new blocks, each block should be mined with the difficulty they enter and linked to the previous one. If the user chooses to corrupt the chain, the program should let them pick a block and change its data without re-mining it. After that, if the user runs verify, the program must detect the problem and clearly print Chain verification: FALSE. When the user repairs the chain, the program should go back to the first broken block, re-mine it and all blocks after it so the links and hashes are fixed. If the user verifies again, it should now print Chain verification: TRUE.
+- When the user chooses option 1 to add a transaction, their program must (1) ask for the difficulty, (2) ask for the transaction string, (3) actually mine a block (perform proof-of-work) with that difficulty, and then print the exact phrase Total execution time to mine this block was X milliseconds.
+
+- Next, when the user chooses option 2 to verify, their code must check the whole chain and then print Chain verification: TRUE if everything is valid.
+
+- Menu printing: Every time the program loops, it must display the menu exactly as written, including punctuation and wording. If the spacing, periods, or capitalization differ, the Gradescope unit tests will fail.
+
+- When the user selects 3 to “View the blockchain”, the program must print a JSON object that includes: A top-level JSON array named "ds_chain" containing all the blocks. A top-level string field named "chainHash" with the most recent block’s hash. The exact order of fields inside the JSON is not important, but the key names must appear in the output.
+
+- When a user adds new blocks, each block should be mined with the difficulty they enter and linked to the previous one. If the user chooses to corrupt the chain, the program should let them pick a block and change its data without re-mining it. After that, if the user runs verify, the program must detect the problem and clearly print Chain verification: FALSE. When the user repairs the chain, the program should go back to the first broken block, re-mine it and all blocks after it so the links and hashes are fixed. If the user verifies again, it should now print Chain verification: TRUE.
+
 ----
 
 1. The execution (as shown by the console interaction) is correct and includes the same tests as above - using the **same names (Alice, Bob, Carol)** and in the **same order**.
