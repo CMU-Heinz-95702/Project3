@@ -1,9 +1,9 @@
 # 95-702 Distributed Systems For Information Systems Management
-## Project 3 Blockchain and Signatures       Fall 2025
+## Project 3 Blockchain and Signatures       Spring 2026
 
 
-Assigned: Thursday, October 9, 2025
-Due Thursday, October 30, 2025
+Assigned: Monday, February 23, 2026
+Due Monday, March 16, 2026
 
 ### Important Note
 
