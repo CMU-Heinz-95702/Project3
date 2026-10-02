@@ -3,7 +3,8 @@
 
 
 Assigned: Monday, October 5, 2026
-Due: Monday, October 26, 2:00 PM 
+
+Due: Monday, October 26, 2:00 PM
 
 ### Important Note
 
